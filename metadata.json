@@ -1,0 +1,6 @@
+{
+  "name": "Hatten Auto",
+  "description": "Multi-brand pre-owned car showroom in Farwaniya – Ardiya, Kuwait. Browse verified inventory in English and Arabic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,170 @@
+{
+  "brandName": "Hatten Auto",
+  "brandShort": "Hatten",
+  "nav": {
+    "home": "Home",
+    "brands": "Brands",
+    "allCars": "All Cars",
+    "howItWorks": "How It Works",
+    "about": "About Us",
+    "contact": "Contact Us"
+  },
+  "cta": {
+    "viewCars": "View Cars",
+    "viewAll": "View All",
+    "details": "Details",
+    "whatsapp": "WhatsApp",
+    "callNow": "Call Now",
+    "send": "Send",
+    "browseBrand": "Browse brand",
+    "resetFilters": "Reset filters",
+    "openMap": "Open in Google Maps",
+    "viewSimilar": "Explore all inventory",
+    "backToCars": "Back to All Cars",
+    "instagram": "Instagram",
+    "cars": "Cars",
+    "call": "Call"
+  },
+  "labels": {
+    "price": "Price",
+    "year": "Year",
+    "mileage": "Mileage",
+    "km": "KM",
+    "kwd": "KWD",
+    "brand": "Brand",
+    "bodyType": "Body type",
+    "status": "Status",
+    "available": "Available",
+    "reserved": "Reserved",
+    "sold": "Sold",
+    "transmission": "Transmission",
+    "fuel": "Fuel",
+    "color": "Color",
+    "features": "Features",
+    "searchPlaceholder": "Search brand, model, or trim...",
+    "sortBy": "Sort by",
+    "all": "All",
+    "minYear": "Min year",
+    "maxYear": "Max year",
+    "minPrice": "Min price (KWD)",
+    "maxPrice": "Max price (KWD)",
+    "maxMileage": "Max mileage (KM)",
+    "vehicles": "Vehicles",
+    "brandsCount": "Brands",
+    "newestYear": "Newest model",
+    "noResults": "No vehicles match these filters",
+    "noResultsHint": "Try adjusting your price, year, or mileage criteria.",
+    "possibleDuplicate": "Possible duplicate listing — confirm with showroom",
+    "photoPending": "Showroom photo pending",
+    "photoSlotHint": "Add photo to /public/cars/",
+    "editableField": "Editable",
+    "hoursEditable": "[Working hours — to be confirmed by showroom]",
+    "emailEditable": "[Email address — to be added by showroom]",
+    "location": "Farwaniya – Ardiya, Kuwait",
+    "phone": "+965 5119 8833",
+    "name": "Name",
+    "phoneNumber": "Phone number",
+    "carOfInterest": "Car of interest",
+    "message": "Message",
+    "optional": "optional"
+  },
+  "bodyTypes": {
+    "Sedan": "Sedan",
+    "SUV": "SUV",
+    "Hatchback": "Hatchback",
+    "Coupe": "Coupe",
+    "Pickup": "Pickup",
+    "Loader / Truck": "Loader / Truck"
+  },
+  "sortOptions": {
+    "newest": "Newest year",
+    "priceLow": "Price: Low to high",
+    "priceHigh": "Price: High to low",
+    "mileageLow": "Mileage: Low to high",
+    "brandAZ": "Brand: A to Z"
+  },
+  "hero": {
+    "kicker": "Farwaniya – Ardiya, Kuwait",
+    "headline": "Your Next Car Awaits at Hatten Auto",
+    "subtitle": "Multi-brand pre-owned vehicles in Kuwait. Browse current showroom listings and message us directly on WhatsApp.",
+    "statsCaption": "Live counts from showroom inventory"
+  },
+  "sections": {
+    "brandsEyebrow": "Browse by make",
+    "brandsTitle": "Brands in Our Showroom",
+    "brandsSubtitle": "Explore every marque currently represented at Hatten Auto. Select any brand to view its full lineup.",
+    "latestTitle": "Latest Cars",
+    "latestSubtitle": "Newest model years first, starting with the 2026 Chevrolet Captiva and 2025 Forthing T5.",
+    "byBrandTitle": "Explore Every Brand",
+    "byBrandSubtitle": "Swipe through each marque's available vehicles or open its dedicated brand page.",
+    "howItWorksTitle": "How It Works",
+    "howItWorksSubtitle": "A clear four-step path from browsing online to driving home.",
+    "howItWorksEditableNote": "Editable section — showroom owner should confirm final process details before publishing.",
+    "aboutTitle": "About Us",
+    "aboutLead": "Hatten Auto is a multi-brand car showroom located in Farwaniya – Ardiya, Kuwait, offering primarily pre-owned sedans, SUVs, hatchbacks, and coupes.",
+    "aboutOfferTitle": "What we offer",
+    "aboutOfferBody": "A curated mix of European, Japanese, Korean, American, and Chinese marques—each listed transparently with model year, mileage, and asking price in KWD.",
+    "aboutVisitTitle": "Why visit Ardiya",
+    "aboutVisitBody": "Inspect vehicles in person, compare multiple brands side by side in one visit, and speak directly with our team by phone or WhatsApp.",
+    "aboutLocationNote": "Listing details and prices come from the showroom inventory and should be confirmed directly with Hatten Auto before visiting.",
+    "contactTitle": "Contact Us",
+    "contactSubtitle": "Reach our team directly on WhatsApp or by phone, or send your inquiry below.",
+    "formTitle": "Send an Inquiry on WhatsApp",
+    "formNote": "Submitting opens WhatsApp with your message prefilled for +965 5119 8833.",
+    "mapTitle": "Showroom Location",
+    "mapSubtitle": "Farwaniya – Ardiya, Kuwait",
+    "similarTitle": "Similar Cars",
+    "specificationsTitle": "Specifications",
+    "footerNote": "Multi-brand pre-owned car showroom in Farwaniya – Ardiya, Kuwait.",
+    "rights": "Hatten Auto. All rights reserved. Prices and availability should be confirmed with the showroom."
+  },
+  "steps": [
+    {
+      "number": "01",
+      "title": "Choose your car",
+      "description": "Browse by brand, body type, year, mileage, or price in KWD to shortlist vehicles that fit your needs."
+    },
+    {
+      "number": "02",
+      "title": "Contact us",
+      "description": "Message us on WhatsApp or call +965 5119 8833 to confirm availability, vehicle details, and a viewing time."
+    },
+    {
+      "number": "03",
+      "title": "Visit and inspect",
+      "description": "Visit Hatten Auto in Farwaniya – Ardiya, Kuwait to view the vehicle in person and complete your own inspection."
+    },
+    {
+      "number": "04",
+      "title": "Pay and transfer ownership",
+      "description": "Once you are satisfied, finalize payment and proceed with official ownership transfer procedures."
+    }
+  ],
+  "pages": {
+    "brandsTitle": "Brands",
+    "brandsSubtitle": "Every marque currently listed at Hatten Auto in Farwaniya – Ardiya, Kuwait.",
+    "allCarsTitle": "All Cars",
+    "allCarsSubtitle": "Filter our complete inventory by brand, body type, model year, price, and mileage.",
+    "brandIntroTemplate": "Pre-owned {brand} vehicles currently listed at Hatten Auto in Farwaniya – Ardiya, Kuwait. Confirm availability and vehicle specifications directly with the showroom.",
+    "showingCount": "Showing {count} of {total} vehicles",
+    "ownerNoteTitle": "Inventory verification note",
+    "ownerNoteBody": "Listings highlighted as possible duplicates match in model, year, mileage, and price and should be verified by the showroom owner before publishing.",
+    "contactFormSuccess": "Opening WhatsApp with your message...",
+    "notFoundTitle": "Listing not found",
+    "notFoundBody": "This vehicle or brand page could not be found in the current inventory."
+  },
+  "whatsappTemplates": {
+    "general": "Hello Hatten Auto, I would like to inquire about your available vehicles.",
+    "carInquiry": "Hello Hatten Auto, I am interested in the {car} ({year}, {km} KM, {price} KWD). Is it still available?",
+    "contactForm": "Hello Hatten Auto,\nName: {name}\nPhone: {phone}\nCar of interest: {car}\nMessage: {message}"
+  },
+  "seo": {
+    "homeTitle": "Hatten Auto – Multi-Brand Car Showroom in Kuwait",
+    "homeDesc": "Explore pre-owned vehicles from 22 brands at Hatten Auto in Farwaniya – Ardiya, Kuwait. Call or WhatsApp +965 5119 8833.",
+    "brandsTitle": "Brands – Hatten Auto Kuwait",
+    "carsTitle": "All Cars – Hatten Auto Kuwait",
+    "howTitle": "How It Works – Hatten Auto Kuwait",
+    "aboutTitle": "About Us – Hatten Auto Kuwait",
+    "contactTitle": "Contact Us – Hatten Auto Kuwait"
+  }
+}
